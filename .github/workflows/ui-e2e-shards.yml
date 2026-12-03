@@ -9,7 +9,11 @@ on:
 jobs:
   test:
     name: Playwright
-    if: github.repository == 'desplega-ai/agent-swarm'
+    if: >-
+      github.repository == 'desplega-ai/agent-swarm' ||
+      (github.repository == 'vadimreutskiy/agent-swarm' &&
+      github.event_name == 'pull_request' &&
+      github.base_ref == 'codex/deferral-base-b50f65835')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
