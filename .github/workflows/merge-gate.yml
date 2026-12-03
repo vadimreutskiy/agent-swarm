@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - main
+      - codex/deferral-base-b50f65835
   # Run the same gate when GitHub's merge queue forms a merge group, so the
   # "Merge Gate" required check reports a status for queued PRs. Without this,
   # a merge-queue-required check would never run and PRs would be stuck.

@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - main
+      - codex/deferral-base-b50f65835
     # edited: re-check when the author fixes the description or the title
     # (a fix: title requires more sections). No push needed.
     # synchronize: attach the check to every new head SHA.
